@@ -1,0 +1,10 @@
+@media(max-width:1199px){.hero-text h1{font-size:46px}.features{margin:-100px 16px 0}}
+@media(max-width:991px){
+ .hero{padding:0 20px}.hero-row{min-height:auto;padding:40px 0 120px}.hero-text h1{font-size:38px}
+ .features{margin:-80px 8px 0}.product-row{flex-wrap:wrap}.product-row>div{flex:0 0 33.33%;max-width:33.33%}
+ .cat{flex:0 0 calc((100% - 32px)/3)}.banner{height:460px}.title{font-size:26px}.search{width:100%}}
+@media(max-width:575px){
+ .hero-text h1{font-size:30px}.sale{font-size:18px}.product-row>div{flex:0 0 50%;max-width:50%}
+ .cat{flex:0 0 calc((100% - 16px)/2)}.topbar span:last-child{display:none}.features .feat{font-size:22px}
+ .sec{padding:44px 12px}.testi{padding:50px 0}.pcard img{height:140px}}
+@media(max-width:991px){.crumb{height:70px}.pager{flex-wrap:wrap}}
